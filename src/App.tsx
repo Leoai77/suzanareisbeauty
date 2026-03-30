@@ -123,6 +123,7 @@ const Hero = () => {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
+          className="relative z-10"
         >
           <div className="inline-flex items-center space-x-2 bg-gold/10 text-gold-dark px-4 py-1 rounded-full mb-6">
             <Sparkles size={14} />
@@ -160,11 +161,9 @@ const Hero = () => {
         >
           <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl aspect-[4/5] bg-off-white">
             <img 
-              src="https://i.ibb.co/0pTjMmD1/image.jpg" 
+              src="https://iili.io/BdZfbv2.jpg" 
               alt="Suzana Reis - Estética Facial" 
               className="w-full h-full object-cover block"
-              style={{ imageRendering: '-webkit-optimize-contrast', backfaceVisibility: 'hidden' }}
-              fetchPriority="high"
               decoding="async"
               referrerPolicy="no-referrer"
             />
@@ -172,7 +171,7 @@ const Hero = () => {
           {/* Decorative elements */}
           <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-gold/20 rounded-full blur-3xl -z-10" />
           <div className="absolute -top-6 -right-6 w-48 h-48 bg-gold/10 rounded-full blur-3xl -z-10" />
-          <div className="absolute -bottom-10 -right-10 bg-white p-6 rounded-2xl shadow-xl hidden md:block">
+          <div className="absolute bottom-4 right-4 bg-white p-6 rounded-2xl shadow-2xl hidden md:block z-20 border border-gold/10">
             <div className="flex items-center space-x-4">
               <div className="w-12 h-12 bg-gold/10 rounded-full flex items-center justify-center text-gold">
                 <CheckCircle2 size={24} />
@@ -246,8 +245,8 @@ const About = () => {
           >
             <div className="aspect-square rounded-3xl overflow-hidden shadow-2xl">
               <img 
-                src="https://picsum.photos/seed/clinic/800/800" 
-                alt="Ambiente Clínico" 
+                src="https://iili.io/BdQp2ZQ.jpg" 
+                alt="Suzana Reis" 
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
               />
@@ -276,7 +275,7 @@ const Services = () => {
     {
       name: "Design de sobrancelhas",
       description: "Harmonização do olhar através de técnicas de visagismo para realçar sua expressão facial.",
-      image: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&q=80&w=800"
+      image: "https://i.ibb.co/fVxXWjLn/image.jpg"
     },
     {
       name: "Tratamentos labiais",
@@ -378,11 +377,11 @@ const Results = () => {
               className="space-y-4"
             >
               <div className="rounded-2xl overflow-hidden shadow-lg aspect-[3/4]">
-                <img src="https://picsum.photos/seed/before1/400/533" alt="Antes" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+                <img src="https://iili.io/BdZRFku.jpg" alt="Antes" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
                 <div className="absolute top-4 left-4 bg-black/50 text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded">Antes</div>
               </div>
               <div className="rounded-2xl overflow-hidden shadow-lg aspect-[3/4]">
-                <img src="https://picsum.photos/seed/after1/400/533" alt="Depois" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+                <img src="https://iili.io/BdZRAkg.jpg" alt="Depois" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
                 <div className="absolute top-4 left-4 bg-gold text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded">Depois</div>
               </div>
             </motion.div>
@@ -394,11 +393,11 @@ const Results = () => {
               className="space-y-4 pt-12"
             >
               <div className="rounded-2xl overflow-hidden shadow-lg aspect-[3/4]">
-                <img src="https://picsum.photos/seed/before2/400/533" alt="Antes" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+                <img src="https://iili.io/BdZRT21.jpg" alt="Antes" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
                 <div className="absolute top-4 left-4 bg-black/50 text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded">Antes</div>
               </div>
               <div className="rounded-2xl overflow-hidden shadow-lg aspect-[3/4]">
-                <img src="https://picsum.photos/seed/after2/400/533" alt="Depois" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+                <img src="https://iili.io/BdZR7TJ.jpg" alt="Depois" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
                 <div className="absolute top-4 left-4 bg-gold text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded">Depois</div>
               </div>
             </motion.div>
@@ -531,10 +530,9 @@ const Contact = () => {
           
           <div className="lg:w-1/2 relative min-h-[400px] bg-ink">
             <img 
-              src="https://i.ibb.co/Ndm3LWJQ/image.jpg" 
+              src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&q=80&w=1200" 
               alt="Estética Facial" 
               className="absolute inset-0 w-full h-full object-cover block"
-              style={{ imageRendering: 'auto' }}
               referrerPolicy="no-referrer"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-transparent to-transparent" />
