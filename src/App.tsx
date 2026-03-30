@@ -280,7 +280,7 @@ const Services = () => {
     {
       name: "Tratamentos labiais",
       description: "Hidratação profunda e revitalização para lábios mais saudáveis, macios e rejuvenescidos.",
-      image: "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&q=80&w=800"
+      image: "https://iili.io/BdZR7TJ.jpg"
     }
   ];
 
