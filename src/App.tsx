@@ -58,7 +58,7 @@ const Navbar = () => {
             </a>
           ))}
           <a 
-            href="https://wa.me/5545999999999" 
+            href="https://www.whatsapp.com/catalog/557191671015/?app_absent=0&utm_campaign=Cat%C3%A1logo&utm_source=instabio" 
             target="_blank" 
             rel="noopener noreferrer"
             className="bg-gold text-white px-5 py-2 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-gold-dark transition-all shadow-lg shadow-gold/20"
@@ -97,7 +97,7 @@ const Navbar = () => {
                 </a>
               ))}
               <a 
-                href="https://wa.me/5545999999999" 
+                href="https://www.whatsapp.com/catalog/557191671015/?app_absent=0&utm_campaign=Cat%C3%A1logo&utm_source=instabio" 
                 className="bg-gold text-white p-4 rounded-xl text-center font-bold uppercase tracking-widest"
               >
                 Falar no WhatsApp
@@ -137,7 +137,7 @@ const Hero = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a 
-              href="https://wa.me/5545999999999"
+              href="https://www.whatsapp.com/catalog/557191671015/?app_absent=0&utm_campaign=Cat%C3%A1logo&utm_source=instabio"
               className="bg-gold text-white px-8 py-4 rounded-full font-bold uppercase tracking-widest hover:bg-gold-dark transition-all shadow-xl shadow-gold/30 flex items-center justify-center group"
             >
               Agende sua avaliação
@@ -323,7 +323,7 @@ const Services = () => {
                   {service.description}
                 </p>
                 <a 
-                  href="https://wa.me/5545999999999" 
+                  href="https://www.whatsapp.com/catalog/557191671015/?app_absent=0&utm_campaign=Cat%C3%A1logo&utm_source=instabio" 
                   className="text-xs font-bold uppercase tracking-widest text-gold flex items-center hover:translate-x-2 transition-transform"
                 >
                   Saber mais <ChevronRight size={14} className="ml-1" />
@@ -489,7 +489,7 @@ const Contact = () => {
             
             <div className="space-y-8">
               <a 
-                href="https://wa.me/5545999999999" 
+                href="https://www.whatsapp.com/catalog/557191671015/?app_absent=0&utm_campaign=Cat%C3%A1logo&utm_source=instabio" 
                 className="flex items-center space-x-6 group"
               >
                 <div className="w-14 h-14 rounded-2xl bg-gold/10 flex items-center justify-center text-gold group-hover:bg-gold group-hover:text-white transition-all">
@@ -497,7 +497,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-xs text-white/40 uppercase tracking-widest font-bold mb-1">WhatsApp</p>
-                  <p className="text-xl text-white font-serif">(45) 99999-9999</p>
+                  <p className="text-xl text-white font-serif">(71) 9167-1015</p>
                 </div>
               </a>
               
@@ -539,7 +539,7 @@ const Contact = () => {
             
             <div className="absolute bottom-12 left-12 right-12">
               <a 
-                href="https://wa.me/5545999999999"
+                href="https://www.whatsapp.com/catalog/557191671015/?app_absent=0&utm_campaign=Cat%C3%A1logo&utm_source=instabio"
                 className="w-full bg-gold text-white py-5 rounded-2xl font-bold uppercase tracking-widest text-center block hover:bg-gold-dark transition-all shadow-2xl shadow-gold/20"
               >
                 Agendar via WhatsApp
@@ -592,7 +592,7 @@ export default function App() {
       
       {/* Floating WhatsApp Button */}
       <a 
-        href="https://wa.me/5545999999999"
+        href="https://www.whatsapp.com/catalog/557191671015/?app_absent=0&utm_campaign=Cat%C3%A1logo&utm_source=instabio"
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-8 right-8 z-50 w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform group"
